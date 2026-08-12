@@ -24,7 +24,7 @@ class _ChatScreenState extends State<ChatScreen> {
   bool _isTyping = false;
 
   final String _apiKey =
-      'AIzaSyAgumtLCvV2RYFDWVQJBG4pTIwkpvPg8tA'; // Replace with actual API key
+      'Your_API_Key'; // Replace with actual API key
 
   final Map<String, String> predefinedResponses = {
     "hi": "Hello! How can I help you today?",
